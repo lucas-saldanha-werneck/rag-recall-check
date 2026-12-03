@@ -1,0 +1,14 @@
+{"id": "q1", "kind": "keyword", "query": "reconcile invoices against the ledger", "gold": ["fin-1"]}
+{"id": "q2", "kind": "keyword", "query": "who approves expense claims over two hundred dollars", "gold": ["fin-2"]}
+{"id": "q3", "kind": "keyword", "query": "indemnity and termination clauses in vendor agreement", "gold": ["leg-1"]}
+{"id": "q4", "kind": "keyword", "query": "headlines sentence case alt text", "gold": ["cnt-1"]}
+{"id": "q5", "kind": "keyword", "query": "discount approval regional director", "gold": ["sal-2"]}
+{"id": "q6", "kind": "keyword", "query": "on-call engineers acknowledge alerts postmortem", "gold": ["it-3"]}
+{"id": "q7", "kind": "paraphrase", "query": "how long do we keep old client files", "gold": ["leg-2"]}
+{"id": "q8", "kind": "paraphrase", "query": "what happens when someone asks us for the information we hold about them", "gold": ["leg-3"]}
+{"id": "q9", "kind": "paraphrase", "query": "who signs off on a statement to journalists", "gold": ["com-1"]}
+{"id": "q10", "kind": "paraphrase", "query": "when do we reach out about extending a customer's agreement", "gold": ["sal-3"]}
+{"id": "q11", "kind": "paraphrase", "query": "how quickly must we say something publicly after an outage", "gold": ["com-2"]}
+{"id": "q12", "kind": "paraphrase", "query": "getting articles adapted for other countries", "gold": ["cnt-3"]}
+{"id": "q13", "kind": "paraphrase", "query": "how do we prepare projected earnings", "gold": ["fin-3"]}
+{"id": "q14", "kind": "paraphrase", "query": "how often must people change their logins", "gold": ["it-1"]}

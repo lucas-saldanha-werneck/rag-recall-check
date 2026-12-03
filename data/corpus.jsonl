@@ -1,0 +1,18 @@
+{"id": "fin-1", "text": "Month-end close: accountants reconcile invoices against the ledger and flag unmatched payments before the books are locked."}
+{"id": "fin-2", "text": "Expense policy: employees submit receipts within thirty days; managers approve claims above two hundred dollars."}
+{"id": "fin-3", "text": "Budget forecast: finance updates the quarterly forecast using actual revenue and headcount plans."}
+{"id": "leg-1", "text": "Contract review: legal checks indemnity, termination and liability clauses before any vendor agreement is signed."}
+{"id": "leg-2", "text": "Data retention: customer records are deleted after seven years unless a legal hold applies."}
+{"id": "leg-3", "text": "Privacy requests: individuals may ask for a copy of their personal data, answered within thirty days."}
+{"id": "com-1", "text": "Press releases are drafted by communications and approved by the chief executive before publication."}
+{"id": "com-2", "text": "Crisis playbook: the spokesperson issues a holding statement within one hour of an incident."}
+{"id": "com-3", "text": "Internal newsletter goes out every Friday with product launches and team announcements."}
+{"id": "cnt-1", "text": "Editorial style guide: headlines use sentence case, articles cite sources, and images need alt text."}
+{"id": "cnt-2", "text": "Content calendar: editors schedule publishing slots a month ahead and track drafts in the shared board."}
+{"id": "cnt-3", "text": "Translation workflow: finished articles are sent to regional editors for localisation within five days."}
+{"id": "sal-1", "text": "Lead scoring: sales assigns points for company size, job title and recent product page visits."}
+{"id": "sal-2", "text": "Discount approval: reps may offer ten percent; anything higher needs the regional director."}
+{"id": "sal-3", "text": "Renewal process: account managers contact customers ninety days before the contract ends."}
+{"id": "it-1", "text": "Password policy: staff rotate credentials every ninety days and use a hardware key for admin tools."}
+{"id": "it-2", "text": "Laptop onboarding: new hires receive a managed device configured by the helpdesk on day one."}
+{"id": "it-3", "text": "Incident response: on-call engineers acknowledge alerts within fifteen minutes and write a postmortem."}
